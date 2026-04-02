@@ -1,0 +1,7 @@
+import pandas as pd
+
+url = "https://raw.githubusercontent.com/plotly/datasets/master/diabetes.csv"
+df = pd.read_csv(url)
+
+df.to_csv("diabetes.csv", index=False)
+print("Dataset downloaded successfully!")
